@@ -1,14 +1,14 @@
 jenv: Java enVironment Manager，管理Java的开发环境。 当你从github clone出代码后，发现build.xml, pom.xml和build.gradle等文件，你突然发现Ant，Maven和Gradle还米有安装，太悲催啦。 你发现一个gist非常不错，想要运行一下，突然发现gist是Groovy代码，靠，还没有安装Groovy。开发完成后，应用要做jdk 1.5的兼容，突然发现1.5的环境还没有。所有这些和环境相关的问题就是jenv要解决的问题，而且以一种非常简单的方式。
 
 ###为何要选择jenv？
-    建立一个Java的开发环境不容易，你首先要安装Jdk，接下来你要下载各种工具，如ant，maven等，接下来是各种web server，你需要浪费很多的时间在下载安装。安装的过程也非常繁复，你需要设置各种XXX_HOME，修改PATH变量等。过一段时间后，遇到工具升级，你又要重新修改XXX_HOME，调整PATH变量，又会浪费你不少时间。选择jenv后，你会拥有：
+建立一个Java的开发环境不容易，你首先要安装Jdk，接下来你要下载各种工具，如ant，maven等，接下来是各种web server，你需要浪费很多的时间在下载安装。安装的过程也非常繁复，你需要设置各种XXX_HOME，修改PATH变量等。过一段时间后，遇到工具升级，你又要重新修改XXX_HOME，调整PATH变量，又会浪费你不少时间。选择jenv后，你会拥有：
 
-###安装Java的版本非常容易，不管是6，7还是8
-安装工具很容易，Ant、Maven、Tomcat非常简单，一个指令完成，没有XXX_HOME设置，不需要调整PATH
-维护版本很容易，只需要安装新版本，然后卸载老版本就可以啦，其他没有工作
-目录是标准和规范的，所有的candidate都安装在.jenv/candidates目录下，并且安装candidate/version进行目录划分，这对IDE也非常友好，在IDE中可以直接扫描出指定版本的jdk、tomcat、maven等等。
-扩展容易。你可以fork jenv，在公司内部形成一个特定版本的jenv来管理内部的开发。如tomcat是经过调整的，已经包含数据源、mail session等，公司内部特定的工具等
-清静啦：.bash_profile中没有那么多设置啦，PATH也没有那么长啦，你不用再做繁琐低级的工作啦。
+* 安装Java的版本非常容易，不管是6，7还是8
+* 安装工具很容易，Ant、Maven、Tomcat非常简单，一个指令完成，没有XXX_HOME设置，不需要调整PATH
+* 维护版本很容易，只需要安装新版本，然后卸载老版本就可以啦，其他没有工作
+* 目录是标准和规范的，所有的candidate都安装在.jenv/candidates目录下，并且安装candidate/version进行目录划分，这对IDE也非常友好，在IDE中可以直接扫描出指定版本的jdk、tomcat、maven等等。
+* 扩展容易。你可以fork jenv，在公司内部形成一个特定版本的jenv来管理内部的开发。如tomcat是经过调整的，已经包含数据源、mail session等，公司内部特定的工具等
+* 清静啦：.bash_profile中没有那么多设置啦，PATH也没有那么长啦，你不用再做繁琐低级的工作啦。
 
 ###jenv基本介绍：
     jenv命令主要包含三个部分： command, candidate 和 version。command为命令，如install ,list等，表示要执行某一操作； candidate就是应征者的名称，如java，ant等，表示可以被安装的开发包或者工具，是命令的操作对象；version是应征者的版本，如3.0.4, 2.2.1等，某些指令需要用到版本，如安装，设置为默认等。 所有的命令可以通过 jenv help获取。 所有的应征者的信息通过 jenv candidates获取，某一candidate的版本列表通过 jenv list canidate_name 来获取。
@@ -23,7 +23,7 @@ jenv: Java enVironment Manager，管理Java的开发环境。 当你从github cl
 
    处于便捷考虑还提供了下面的一些指令：
 
-cd:  进入到candidate的安装目录。 有的时候我们需要修改软件的相关配置，我们需要进入安装目录，使用 jenv cd candidate_name [version]  即可。 如果省略version则会进入默认版本的安装目录。 
+* cd:  进入到candidate的安装目录。 有的时候我们需要修改软件的相关配置，我们需要进入安装目录，使用 jenv cd candidate_name [version]  即可。 如果省略version则会进入默认版本的安装目录。 
 
 ### jenv集成了哪些candidate
    jenv支持哪些candidate？jenv主要是管理Java下的SDK和Tool，Library不在所属的范围，Java中Library主要是通过maven和gradle进行管理，所以没有必要让jenv来管理Library。 jenv支持的SDK和Tool各种各样，没有特定的要求，当然并不是所有的工具都会包含到，如果遗漏了一些工具，你可以给我(@linux_china) 留言，我会及时加上。由于一些工具的商业授权问题，可能不会被包含，希望谅解。
