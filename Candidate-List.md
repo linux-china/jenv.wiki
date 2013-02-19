@@ -45,5 +45,5 @@ Candidate List
    Clojure is a dynamic programming language with dialect of Lisp in JVM
 #####Kotlin
    Statically typed programming language that compiles to JVM byte codes and JavaScript
-#####Jmeter
+#####JMeter
    Java performance testing tool.
