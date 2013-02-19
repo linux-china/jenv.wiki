@@ -1,7 +1,14 @@
 jenv wiki and resources. 
 
-[Change Log](https://github.com/linux-china/jenv/wiki/Change-Log)
-
+### Documents
 [Candidate List](https://github.com/linux-china/jenv/wiki/Candidate-List)
 
 [Chinese Introducation](https://github.com/linux-china/jenv/wiki/Chinese-Introduction)
+
+[Change Log](https://github.com/linux-china/jenv/wiki/Change-Log)
+
+### Thanks
+jenv inspired from GVM, and thank you GVM guys.
+
+### Contact
+You can contact me @linux_china on Twitter and Weibo
