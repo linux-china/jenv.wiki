@@ -11,22 +11,22 @@ jenv: Java enVironment Manager，管理Java的开发环境。 当你从github cl
 * 清静啦：.bash_profile中没有那么多设置啦，PATH也没有那么长啦，你不用再做繁琐低级的工作啦。
 
 ###jenv基本介绍：
-    jenv命令主要包含三个部分： command, candidate 和 version。command为命令，如install ,list等，表示要执行某一操作； candidate就是应征者的名称，如java，ant等，表示可以被安装的开发包或者工具，是命令的操作对象；version是应征者的版本，如3.0.4, 2.2.1等，某些指令需要用到版本，如安装，设置为默认等。 所有的命令可以通过 jenv help获取。 所有的应征者的信息通过 jenv candidates获取，某一candidate的版本列表通过 jenv list canidate_name 来获取。
+jenv命令主要包含三个部分： command, candidate 和 version。command为命令，如install ,list等，表示要执行某一操作； candidate就是应征者的名称，如java，ant等，表示可以被安装的开发包或者工具，是命令的操作对象；version是应征者的版本，如3.0.4, 2.2.1等，某些指令需要用到版本，如安装，设置为默认等。 所有的命令可以通过 jenv help获取。 所有的应征者的信息通过 jenv candidates获取，某一candidate的版本列表通过 jenv list canidate_name 来获取。
 
 ###jenv安装和更新
-   jenv的安装非常简单，你只需要打开你喜欢的控制台(xterm,iTerm等)，然后输入 curl -s get.jvmtool.mvnsearch.org | bash  就可以完成安装，然后你重新打开控制台或一个控制台tab或者在控制台输入 source $HOME/.jenv/bin/jenv-init.sh 即可。升级也非常简单，只需要执行 jenv selfupdate，然后重新打开terminal即可。由于jenv采用离线方式存储相关的数据，所以建议你每1-2天进行更新，当然jenv后期会加入更新提示，提示用户进行更新。
+jenv的安装非常简单，你只需要打开你喜欢的控制台(xterm,iTerm等)，然后输入 curl -s get.jvmtool.mvnsearch.org | bash  就可以完成安装，然后你重新打开控制台或一个控制台tab或者在控制台输入 source $HOME/.jenv/bin/jenv-init.sh 即可。升级也非常简单，只需要执行 jenv selfupdate，然后重新打开terminal即可。由于jenv采用离线方式存储相关的数据，所以建议你每1-2天进行更新，当然jenv后期会加入更新提示，提示用户进行更新。
 
 ###jenv的基本操作
-   jenv安装完毕后，接下来我们就需要安装Java开发环境，首先我们要了解jenv支持哪些候选者，输入 jenv candidates 就可以看到candidate列表。 接下来我们输入 jenv list java 查看可用的java版本，jenv会根据你当前操作系统情况下载对应的版本，主要是OS和32位64位的区别。执行 jenv install java 1.7.0_13 安装指定版本的Java，安装完毕后执行java --version或者echo $JAVA_HOME进行查看。
+jenv安装完毕后，接下来我们就需要安装Java开发环境，首先我们要了解jenv支持哪些候选者，输入 jenv candidates 就可以看到candidate列表。 接下来我们输入 jenv list java 查看可用的java版本，jenv会根据你当前操作系统情况下载对应的版本，主要是OS和32位64位的区别。执行 jenv install java 1.7.0_13 安装指定版本的Java，安装完毕后执行java --version或者echo $JAVA_HOME进行查看。
 
-   前面已经介绍啦 jenv candidates 是显示所有应征者列表， jenv list candidate_name 是显示某一candidate的版本列表， jenv install candidate_name version 是安装某一版本的candidate。接下来还有一个就是jenv use和jenv default。由于一个candidate有多个版本，如果我们想做版本切换，那么就使用jenv use candidate_name version，这样就可以切换到candidate的指定版本上。如果我们想设置某一版本作为candidate的默认版本，这样在系统启动后就可以直接使用默认的candidate，如对应的XXX_HOME和PATH的调整。通过 jenv default candidate_name version 就可以设置candidate的默认版本。你可以通过 jenv current candidate_name 来查看默认版本的信息。 如果你想卸载candidate的某一版本，通过 jenv uninstall canidate_name version即可完成。
+前面已经介绍啦 jenv candidates 是显示所有应征者列表， jenv list candidate_name 是显示某一candidate的版本列表， jenv install candidate_name version 是安装某一版本的candidate。接下来还有一个就是jenv use和jenv default。由于一个candidate有多个版本，如果我们想做版本切换，那么就使用jenv use candidate_name version，这样就可以切换到candidate的指定版本上。如果我们想设置某一版本作为candidate的默认版本，这样在系统启动后就可以直接使用默认的candidate，如对应的XXX_HOME和PATH的调整。通过 jenv default candidate_name version 就可以设置candidate的默认版本。你可以通过 jenv current candidate_name 来查看默认版本的信息。 如果你想卸载candidate的某一版本，通过 jenv uninstall canidate_name version即可完成。
 
-   处于便捷考虑还提供了下面的一些指令：
+处于便捷考虑还提供了下面的一些指令：
 
 * cd:  进入到candidate的安装目录。 有的时候我们需要修改软件的相关配置，我们需要进入安装目录，使用 jenv cd candidate_name [version]  即可。 如果省略version则会进入默认版本的安装目录。 
 
 ### jenv集成了哪些candidate
-   jenv支持哪些candidate？jenv主要是管理Java下的SDK和Tool，Library不在所属的范围，Java中Library主要是通过maven和gradle进行管理，所以没有必要让jenv来管理Library。 jenv支持的SDK和Tool各种各样，没有特定的要求，当然并不是所有的工具都会包含到，如果遗漏了一些工具，你可以给我(@linux_china) 留言，我会及时加上。由于一些工具的商业授权问题，可能不会被包含，希望谅解。
+jenv支持哪些candidate？jenv主要是管理Java下的SDK和Tool，Library不在所属的范围，Java中Library主要是通过maven和gradle进行管理，所以没有必要让jenv来管理Library。 jenv支持的SDK和Tool各种各样，没有特定的要求，当然并不是所有的工具都会包含到，如果遗漏了一些工具，你可以给我(@linux_china) 留言，我会及时加上。由于一些工具的商业授权问题，可能不会被包含，希望谅解。
 
 ###IntelliJ IDEA集成
-   jenv的命名和目录是标准的。应征者名称都是产品的名称，版本也是对应的。所有的candidate都安装在.jenv/candidates目录下，并且以candidate_name/version这个目录进行组织。有了标准后，就会被其他工具所识别。jenv IntelliJ Plugin会自动扫描jenv安装目录，自动发现可用的Java版本、各种Web Server等，自动为Groovy Plugin，Scala Plugin等设置对应语言的安装目录，在IDEA中几乎不需要进行任何设置就会完成所有相关的依赖设置。
+jenv的命名和目录是标准的。应征者名称都是产品的名称，版本也是对应的。所有的candidate都安装在.jenv/candidates目录下，并且以candidate_name/version这个目录进行组织。有了标准后，就会被其他工具所识别。jenv IntelliJ Plugin会自动扫描jenv安装目录，自动发现可用的Java版本、各种Web Server等，自动为Groovy Plugin，Scala Plugin等设置对应语言的安装目录，在IDEA中几乎不需要进行任何设置就会完成所有相关的依赖设置。
