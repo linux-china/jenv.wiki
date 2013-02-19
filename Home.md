@@ -1,1 +1,1 @@
-Welcome to the jenv wiki!
+jenv wiki
