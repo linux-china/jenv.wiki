@@ -1,5 +1,3 @@
-jenv中文介绍
-=======================================
 jenv: Java enVironment Manager，管理Java的开发环境。 当你从github clone出代码后，发现build.xml, pom.xml和build.gradle等文件，你突然发现Ant，Maven和Gradle还米有安装，太悲催啦。 你发现一个gist非常不错，想要运行一下，突然发现gist是Groovy代码，靠，还没有安装Groovy。开发完成后，应用要做jdk 1.5的兼容，突然发现1.5的环境还没有。所有这些和环境相关的问题就是jenv要解决的问题，而且以一种非常简单的方式。
 
 ###为何要选择jenv？
