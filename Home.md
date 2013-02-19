@@ -5,6 +5,8 @@ jenv wiki and resources.
 
 [Chinese Introducation](https://github.com/linux-china/jenv/wiki/Chinese-Introduction)
 
+[FAQ](https://github.com/linux-china/jenv/wiki/FAQ)
+
 [Change Log](https://github.com/linux-china/jenv/wiki/Change-Log)
 
 ### Thanks
