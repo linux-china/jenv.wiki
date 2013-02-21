@@ -15,6 +15,7 @@ jenv命令主要包含三个部分： command, candidate 和 version。command�
 
 ###jenv安装和更新
 jenv的安装非常简单，你只需要打开你喜欢的控制台(xterm,iTerm等)，然后输入 curl -s get.jvmtool.mvnsearch.org | bash  就可以完成安装，然后你重新打开控制台或一个控制台tab或者在控制台输入 source $HOME/.jenv/bin/jenv-init.sh 即可。升级也非常简单，只需要执行 jenv selfupdate，然后重新打开terminal即可。由于jenv采用离线方式存储相关的数据，所以建议你每1-2天进行更新，当然jenv后期会加入更新提示，提示用户进行更新。
+jenv支持bash completion，你只要在.bash_profile中添加source "$HOME/.jenv/commands/completion.sh"即可，接下来使用TAB完成command, candidate和version的自动提示。
 
 ###jenv的基本操作
 jenv安装完毕后，接下来我们就需要安装Java开发环境，首先我们要了解jenv支持哪些候选者，输入 jenv candidates 就可以看到candidate列表。 接下来我们输入 jenv list java 查看可用的java版本，jenv会根据你当前操作系统情况下载对应的版本，主要是OS和32位64位的区别。执行 jenv install java 1.7.0_13 安装指定版本的Java，安装完毕后执行java --version或者echo $JAVA_HOME进行查看。
