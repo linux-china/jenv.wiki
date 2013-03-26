@@ -29,5 +29,12 @@ jenv安装完毕后，接下来我们就需要安装Java开发环境，首先我
 ### jenv集成了哪些candidate
 jenv支持哪些candidate？jenv主要是管理Java下的SDK和Tool，Library不在所属的范围，Java中Library主要是通过maven和gradle进行管理，所以没有必要让jenv来管理Library。 jenv支持的SDK和Tool各种各样，没有特定的要求，当然并不是所有的工具都会包含到，如果遗漏了一些工具，你可以给我(@linux_china) 留言，我会及时加上。由于一些工具的商业授权问题，可能不会被包含，希望谅解。
 
+### jenv和git的集成
+有些时候我们的candidate是保存在git仓库中的，我们通过版本控制来控制candidate更新，这个时候我们可以通过install命令安装这些candidate。由于这些candidate还没有被中央仓库创建，所以我们需要在 ~/.jenv/db下创建一个candidates_local的文件，然后添加candidate名称。接下来我们就可以通过以下命令安装基于git的candidate：
+    
+    $jenv install candidate_name version git@github.com:linux-china/groovy_scripts.git
+以后更新也很简单，执行：
+
+    $jenv update candidate_name
 ###IntelliJ IDEA集成
 jenv的命名和目录是标准的。应征者名称都是产品的名称，版本也是对应的。所有的candidate都安装在.jenv/candidates目录下，并且以candidate_name/version这个目录进行组织。有了标准后，就会被其他工具所识别。jenv IntelliJ Plugin会自动扫描jenv安装目录，自动发现可用的Java版本、各种Web Server等，自动为Groovy Plugin，Scala Plugin等设置对应语言的安装目录，在IDEA中几乎不需要进行任何设置就会完成所有相关的依赖设置。
