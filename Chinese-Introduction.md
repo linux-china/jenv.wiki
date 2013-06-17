@@ -49,4 +49,6 @@ jenv主要集成了很多的开源软件，如Ant, Maven, Groovy等，关于集�
     $jenv update candidate_name
 
 ###IntelliJ IDEA集成
-jenv的命名和目录是标准的。应征者名称都是产品的名称，版本也是对应的。所有的candidate都安装在.jenv/candidates目录下，并且以candidate_name/version这个目录进行组织。有了标准后，就会被其他工具所识别。jenv IntelliJ Plugin会自动扫描jenv安装目录，自动发现可用的Java版本、各种Web Server等，自动为Groovy Plugin，Scala Plugin等设置对应语言的安装目录，在IDEA中几乎不需要进行任何设置就会完成所有相关的依赖设置。
+jenv的命名和目录是标准的。应征者名称都是产品的名称，版本也是对应的。所有的candidate都安装在.jenv/candidates目录下，并且以candidate_name/version这个目录进行组织。有了标准后，就会被其他工具所识别。
+jenv IntelliJ Plugin会自动扫描jenv安装目录，自动发现可用的Java版本、各种Web Server等，自动为Groovy Plugin，Scala Plugin等设置对应语言的安装目录，在IDEA中几乎不需要进行任何设置就会完成所有相关的依赖设置。
+关于插件的详情请访问 http://plugins.jetbrains.com/plugin/7229?pr=idea
