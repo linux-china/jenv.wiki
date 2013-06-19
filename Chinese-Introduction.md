@@ -32,7 +32,7 @@ jenv安装完毕后，接下来我们就需要安装Java开发环境，首先我
 * which: 列出当前使用到的软件版本，如 jenv which maven
 * pause: 暂停某一软件的使用，主要用于软件版本的冲突
 * exe: 执行某一软件下的脚本，主要用于脚本名称冲突时。如TomEE和Tomcat都包含startup.sh，这个时候执行 "jenv execute tomcat startup.sh" or "jenv execute tomee startup.sh"
-* default: 设置某一软件的版本为缺省, 如 jenv default maven 3.0.4
+* default: 设置某一软件的版本为缺省, 如 jenv default maven 3.0.5
 * cd: 更改当前目录进入到软件的安装目录，如 jenv cd groovy
 * show: 显示软件的详细信息
 * requirements: 显示jenv对环境的要求
