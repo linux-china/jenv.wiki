@@ -1,3 +1,5 @@
+## jenv首次使用实录
+
 ### 第一步 安装jenv
 	curl -L -s get.jenv.io | bash
 
