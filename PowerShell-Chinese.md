@@ -11,7 +11,7 @@ jenv刚开始只支持Unix Like的操作系统，在Windows下也是通过Cygwin
 
       set-executionpolicy remotesigned
 
-调整以下脚本的执行策略即可。
+调整一下脚本的执行策略即可。
 
 ## jenv对Windows做了什么？
 
