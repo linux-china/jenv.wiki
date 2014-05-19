@@ -5,6 +5,8 @@ jenv wiki and resources.
 
 [Chinese Introducation](https://github.com/linux-china/jenv/wiki/Chinese-Introduction)
 
+[jenv PowerShell Chinese Introducation](https://github.com/linux-china/jenv/wiki/PowerShell-Chinese)
+
 [Record for the first time to use jenv (Chinese version)](https://github.com/linux-china/jenv/wiki/Record-for-the-first-time-to-use-jenv-%5BChinese-version%5D)
 
 [FAQ](https://github.com/linux-china/jenv/wiki/FAQ)
