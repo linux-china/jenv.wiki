@@ -46,12 +46,12 @@ Available scala Versions
    2.10.0
 
 ```
-jenv install scala 2.9.3
+jenv install scala 2.11.0
 
 ...
-Do you want scala 2.9.3 to be set as default? (Y/n): y
+Do you want scala 2.11.0 to be set as default? (Y/n): y
 ```
 > 
-Setting scala 2.9.3 as default.
+Setting scala 2.11.0 as default.
 > 
 Done installing!
