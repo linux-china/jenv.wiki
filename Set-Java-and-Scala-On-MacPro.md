@@ -19,6 +19,7 @@ jenv default java 1.8.0_40
 > Default java version set to 1.8.0_40
 
 ### Scala
+#### using jenv lasted version
 ```
 jenv ls scala
 ```
@@ -55,3 +56,14 @@ Do you want scala 2.11.0 to be set as default? (Y/n): y
 Setting scala 2.11.0 as default.
 > 
 Done installing!
+
+#### using lasted version
+
+download firstly and then:
+
+```
+ln -s /Users/erichan/Garden/scala-2.11.6 .jenv/candidates/scala/2.11.6
+[erichan@Han-Yosemite ~]$ jenv list scala
+[erichan@Han-Yosemite ~]$ jenv default scala 2.11.6
+```
+> Default scala version set to 2.11.6
