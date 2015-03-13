@@ -1,3 +1,4 @@
+### Java
 #### 1. download and install
 ```
 axel -n 10 http://download.oracle.com/otn-pub/java/jdk/8u40-b26/jdk-8u40-macosx-x64.dmg?AuthParam=...
@@ -16,3 +17,41 @@ ln -s /Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home/ .jenv/can
 jenv default java 1.8.0_40 
 ```
 > Default java version set to 1.8.0_40
+
+### Scala
+```
+jenv ls scala
+```
+> 
+Available scala Versions
+> 
+\=========================
+> 
+   2.9.3
+> 
+   2.9.2
+> 
+   2.11.0-RC3
+> 
+   2.11.0
+> 
+   2.10.4
+> 
+   2.10.3
+> 
+   2.10.2
+>  
+   2.10.1
+> 
+   2.10.0
+
+```
+jenv install scala 2.9.3
+
+...
+Do you want scala 2.9.3 to be set as default? (Y/n): y
+```
+> 
+Setting scala 2.9.3 as default.
+> 
+Done installing!
